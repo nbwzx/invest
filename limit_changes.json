@@ -1,6 +1,69 @@
 {
-  "generated_at": "2026-11-30T05:58:29.198165+00:00",
+  "generated_at": "2026-12-01T14:06:50.896591+00:00",
   "changes": [
+    {
+      "code": "160717",
+      "name": "嘉实H股指数(QDII-LOF)",
+      "old_limit": 100000000000.0,
+      "new_limit": 0,
+      "change_date": "2026-12-01"
+    },
+    {
+      "code": "001668",
+      "name": "汇添富全球移动互联混合(QDII)人民币A",
+      "old_limit": 500.0,
+      "new_limit": 200.0,
+      "change_date": "2026-12-01"
+    },
+    {
+      "code": "161815",
+      "name": "银华抗通胀主题(QDII-FOF-LOF)A",
+      "old_limit": 100000000000.0,
+      "new_limit": 0,
+      "change_date": "2026-12-01"
+    },
+    {
+      "code": "160216",
+      "name": "国泰大宗商品(QDII-LOF)A",
+      "old_limit": 300000.0,
+      "new_limit": 0,
+      "change_date": "2026-12-01"
+    },
+    {
+      "code": "080006",
+      "name": "长盛环球行业混合(QDII)A",
+      "old_limit": 1000.0,
+      "new_limit": 10000.0,
+      "change_date": "2026-12-01"
+    },
+    {
+      "code": "015202",
+      "name": "汇添富全球移动互联混合(QDII)人民币C",
+      "old_limit": 500.0,
+      "new_limit": 200.0,
+      "change_date": "2026-12-01"
+    },
+    {
+      "code": "501312",
+      "name": "华宝海外科技股票(QDII-LOF)A",
+      "old_limit": 20.0,
+      "new_limit": 0,
+      "change_date": "2026-12-01"
+    },
+    {
+      "code": "165513",
+      "name": "中信保诚全球商品(QDII)A",
+      "old_limit": 100000000000.0,
+      "new_limit": 0,
+      "change_date": "2026-12-01"
+    },
+    {
+      "code": "028491",
+      "name": "长盛环球行业混合(QDII)C",
+      "old_limit": 1000.0,
+      "new_limit": 10000.0,
+      "change_date": "2026-12-01"
+    },
     {
       "code": "006373",
       "name": "国富全球科技互联混合(QDII)人民币A",
