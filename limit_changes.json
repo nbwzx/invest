@@ -1,6 +1,62 @@
 {
-  "generated_at": "2026-12-02T19:57:50.413528+00:00",
+  "generated_at": "2026-12-03T23:32:32.293514+00:00",
   "changes": [
+    {
+      "code": "486002",
+      "name": "工银全球精选股票(QDII)",
+      "old_limit": 100.0,
+      "new_limit": 50000.0,
+      "change_date": "2026-12-03"
+    },
+    {
+      "code": "270042",
+      "name": "广发纳斯达克100ETF联接人民币(QDII)A",
+      "old_limit": 0,
+      "new_limit": 10.0,
+      "change_date": "2026-12-03"
+    },
+    {
+      "code": "001668",
+      "name": "汇添富全球移动互联混合(QDII)人民币A",
+      "old_limit": 200.0,
+      "new_limit": 0,
+      "change_date": "2026-12-03"
+    },
+    {
+      "code": "160216",
+      "name": "国泰大宗商品(QDII-LOF)A",
+      "old_limit": 0,
+      "new_limit": 300000.0,
+      "change_date": "2026-12-03"
+    },
+    {
+      "code": "006373",
+      "name": "国富全球科技互联混合(QDII)人民币A",
+      "old_limit": 10000.0,
+      "new_limit": 100.0,
+      "change_date": "2026-12-03"
+    },
+    {
+      "code": "006479",
+      "name": "广发纳斯达克100ETF联接人民币(QDII)C",
+      "old_limit": 0,
+      "new_limit": 10.0,
+      "change_date": "2026-12-03"
+    },
+    {
+      "code": "015202",
+      "name": "汇添富全球移动互联混合(QDII)人民币C",
+      "old_limit": 200.0,
+      "new_limit": 0,
+      "change_date": "2026-12-03"
+    },
+    {
+      "code": "021842",
+      "name": "国富全球科技互联混合(QDII)人民币C",
+      "old_limit": 10000.0,
+      "new_limit": 100.0,
+      "change_date": "2026-12-03"
+    },
     {
       "code": "457001",
       "name": "国富亚洲机会股票(QDII)A",
