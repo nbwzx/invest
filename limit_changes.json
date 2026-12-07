@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T05:38:41.724786+00:00",
+  "generated_at": "2026-12-07T06:01:06.681038+00:00",
   "changes": [
     {
       "code": "017654",
@@ -2478,34 +2478,6 @@
       "old_limit": 20000.0,
       "new_limit": 0,
       "change_date": "2026-11-07"
-    },
-    {
-      "code": "080006",
-      "name": "长盛环球行业混合(QDII)A",
-      "old_limit": 100.0,
-      "new_limit": 10000.0,
-      "change_date": "2026-11-06"
-    },
-    {
-      "code": "020515",
-      "name": "华泰柏瑞东南亚科技ETF发起式联接(QDII)A",
-      "old_limit": 500.0,
-      "new_limit": 0,
-      "change_date": "2026-11-06"
-    },
-    {
-      "code": "020516",
-      "name": "华泰柏瑞东南亚科技ETF发起式联接(QDII)C",
-      "old_limit": 500.0,
-      "new_limit": 0,
-      "change_date": "2026-11-06"
-    },
-    {
-      "code": "028491",
-      "name": "长盛环球行业混合(QDII)C",
-      "old_limit": 100.0,
-      "new_limit": 10000.0,
-      "change_date": "2026-11-06"
     }
   ]
 }
