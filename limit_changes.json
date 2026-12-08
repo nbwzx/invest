@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-07T06:01:06.681038+00:00",
+  "generated_at": "2026-12-08T09:42:05.155216+00:00",
   "changes": [
+    {
+      "code": "160717",
+      "name": "嘉实H股指数(QDII-LOF)",
+      "old_limit": 100000000000.0,
+      "new_limit": 0,
+      "change_date": "2026-12-08"
+    },
+    {
+      "code": "539002",
+      "name": "建信新兴市场混合(QDII)A",
+      "old_limit": 1000.0,
+      "new_limit": 3000.0,
+      "change_date": "2026-12-08"
+    },
+    {
+      "code": "018147",
+      "name": "建信新兴市场混合(QDII)C",
+      "old_limit": 1000.0,
+      "new_limit": 3000.0,
+      "change_date": "2026-12-08"
+    },
+    {
+      "code": "020515",
+      "name": "华泰柏瑞东南亚科技ETF发起式联接(QDII)A",
+      "old_limit": 0,
+      "new_limit": 500.0,
+      "change_date": "2026-12-08"
+    },
+    {
+      "code": "020516",
+      "name": "华泰柏瑞东南亚科技ETF发起式联接(QDII)C",
+      "old_limit": 0,
+      "new_limit": 500.0,
+      "change_date": "2026-12-08"
+    },
     {
       "code": "017654",
       "name": "创金合信全球芯片产业股票发起(QDII)C",
@@ -2450,34 +2485,6 @@
       "old_limit": 0,
       "new_limit": 20000.0,
       "change_date": "2026-11-10"
-    },
-    {
-      "code": "006555",
-      "name": "浦银全球智能科技(QDII)A",
-      "old_limit": 1000.0,
-      "new_limit": 0,
-      "change_date": "2026-11-07"
-    },
-    {
-      "code": "014002",
-      "name": "浦银全球智能科技(QDII)C",
-      "old_limit": 1000.0,
-      "new_limit": 0,
-      "change_date": "2026-11-07"
-    },
-    {
-      "code": "021189",
-      "name": "南方亚太精选ETF联接(QDII)A",
-      "old_limit": 20000.0,
-      "new_limit": 0,
-      "change_date": "2026-11-07"
-    },
-    {
-      "code": "021190",
-      "name": "南方亚太精选ETF联接(QDII)C",
-      "old_limit": 20000.0,
-      "new_limit": 0,
-      "change_date": "2026-11-07"
     }
   ]
 }
