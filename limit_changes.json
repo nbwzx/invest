@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-08T09:42:05.155216+00:00",
+  "generated_at": "2026-12-09T09:24:02.449602+00:00",
   "changes": [
+    {
+      "code": "006555",
+      "name": "浦银全球智能科技(QDII)A",
+      "old_limit": 0,
+      "new_limit": 1000.0,
+      "change_date": "2026-12-09"
+    },
+    {
+      "code": "014002",
+      "name": "浦银全球智能科技(QDII)C",
+      "old_limit": 0,
+      "new_limit": 1000.0,
+      "change_date": "2026-12-09"
+    },
+    {
+      "code": "020515",
+      "name": "华泰柏瑞东南亚科技ETF发起式联接(QDII)A",
+      "old_limit": 500.0,
+      "new_limit": 0,
+      "change_date": "2026-12-09"
+    },
+    {
+      "code": "020516",
+      "name": "华泰柏瑞东南亚科技ETF发起式联接(QDII)C",
+      "old_limit": 500.0,
+      "new_limit": 0,
+      "change_date": "2026-12-09"
+    },
+    {
+      "code": "165513",
+      "name": "中信保诚全球商品(QDII)A",
+      "old_limit": 100000000000.0,
+      "new_limit": 0,
+      "change_date": "2026-12-09"
+    },
     {
       "code": "160717",
       "name": "嘉实H股指数(QDII-LOF)",
