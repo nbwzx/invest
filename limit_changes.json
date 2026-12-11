@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-10T12:52:25.032604+00:00",
+  "generated_at": "2026-12-11T13:30:40.383769+00:00",
   "changes": [
+    {
+      "code": "160717",
+      "name": "嘉实H股指数(QDII-LOF)",
+      "old_limit": 0,
+      "new_limit": 100000000000.0,
+      "change_date": "2026-12-11"
+    },
+    {
+      "code": "501312",
+      "name": "华宝海外科技股票(QDII-LOF)A",
+      "old_limit": 20.0,
+      "new_limit": 0,
+      "change_date": "2026-12-11"
+    },
     {
       "code": "020712",
       "name": "华安三菱日联日经225ETF发起式联接(QDII)A",
@@ -2499,55 +2513,6 @@
       "old_limit": 10000.0,
       "new_limit": 0,
       "change_date": "2026-11-11"
-    },
-    {
-      "code": "006105",
-      "name": "宏利印度股票(QDII)A",
-      "old_limit": 100000000000.0,
-      "new_limit": 0,
-      "change_date": "2026-11-10"
-    },
-    {
-      "code": "017436",
-      "name": "华宝纳斯达克精选股票发起式(QDII)A",
-      "old_limit": 2000.0,
-      "new_limit": 200.0,
-      "change_date": "2026-11-10"
-    },
-    {
-      "code": "017437",
-      "name": "华宝纳斯达克精选股票发起式(QDII)C",
-      "old_limit": 2000.0,
-      "new_limit": 200.0,
-      "change_date": "2026-11-10"
-    },
-    {
-      "code": "020515",
-      "name": "华泰柏瑞东南亚科技ETF发起式联接(QDII)A",
-      "old_limit": 0,
-      "new_limit": 500.0,
-      "change_date": "2026-11-10"
-    },
-    {
-      "code": "020516",
-      "name": "华泰柏瑞东南亚科技ETF发起式联接(QDII)C",
-      "old_limit": 0,
-      "new_limit": 500.0,
-      "change_date": "2026-11-10"
-    },
-    {
-      "code": "021189",
-      "name": "南方亚太精选ETF联接(QDII)A",
-      "old_limit": 0,
-      "new_limit": 20000.0,
-      "change_date": "2026-11-10"
-    },
-    {
-      "code": "021190",
-      "name": "南方亚太精选ETF联接(QDII)C",
-      "old_limit": 0,
-      "new_limit": 20000.0,
-      "change_date": "2026-11-10"
     }
   ]
 }
