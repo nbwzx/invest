@@ -1,6 +1,13 @@
 {
-  "generated_at": "2026-12-11T13:30:40.383769+00:00",
+  "generated_at": "2026-12-12T13:37:39.374152+00:00",
   "changes": [
+    {
+      "code": "160213",
+      "name": "国泰纳斯达克100指数",
+      "old_limit": 0,
+      "new_limit": 10.0,
+      "change_date": "2026-12-12"
+    },
     {
       "code": "160717",
       "name": "嘉实H股指数(QDII-LOF)",
@@ -2450,69 +2457,6 @@
       "old_limit": 0,
       "new_limit": 10000.0,
       "change_date": "2026-11-12"
-    },
-    {
-      "code": "161620",
-      "name": "融通核心价值混合A",
-      "old_limit": 100000000000.0,
-      "new_limit": 0,
-      "change_date": "2026-11-11"
-    },
-    {
-      "code": "163813",
-      "name": "中银全球策略(QDII-FOF)A",
-      "old_limit": 5000000.0,
-      "new_limit": 0,
-      "change_date": "2026-11-11"
-    },
-    {
-      "code": "001668",
-      "name": "汇添富全球移动互联混合(QDII)人民币A",
-      "old_limit": 300.0,
-      "new_limit": 500.0,
-      "change_date": "2026-11-11"
-    },
-    {
-      "code": "006105",
-      "name": "宏利印度股票(QDII)A",
-      "old_limit": 0,
-      "new_limit": 100000000000.0,
-      "change_date": "2026-11-11"
-    },
-    {
-      "code": "080006",
-      "name": "长盛环球行业混合(QDII)A",
-      "old_limit": 10000.0,
-      "new_limit": 0,
-      "change_date": "2026-11-11"
-    },
-    {
-      "code": "014127",
-      "name": "融通核心价值混合C",
-      "old_limit": 100000000000.0,
-      "new_limit": 0,
-      "change_date": "2026-11-11"
-    },
-    {
-      "code": "015202",
-      "name": "汇添富全球移动互联混合(QDII)人民币C",
-      "old_limit": 300.0,
-      "new_limit": 500.0,
-      "change_date": "2026-11-11"
-    },
-    {
-      "code": "020957",
-      "name": "中银全球策略(QDII-FOF)C",
-      "old_limit": 5000000.0,
-      "new_limit": 0,
-      "change_date": "2026-11-11"
-    },
-    {
-      "code": "028491",
-      "name": "长盛环球行业混合(QDII)C",
-      "old_limit": 10000.0,
-      "new_limit": 0,
-      "change_date": "2026-11-11"
     }
   ]
 }
