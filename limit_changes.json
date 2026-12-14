@@ -1,6 +1,55 @@
 {
-  "generated_at": "2026-12-13T11:30:42.275788+00:00",
+  "generated_at": "2026-12-14T12:15:10.333470+00:00",
   "changes": [
+    {
+      "code": "160717",
+      "name": "嘉实H股指数(QDII-LOF)",
+      "old_limit": 100000000000.0,
+      "new_limit": 0,
+      "change_date": "2026-12-14"
+    },
+    {
+      "code": "161815",
+      "name": "银华抗通胀主题(QDII-FOF-LOF)A",
+      "old_limit": 100000000000.0,
+      "new_limit": 0,
+      "change_date": "2026-12-14"
+    },
+    {
+      "code": "160216",
+      "name": "国泰大宗商品(QDII-LOF)A",
+      "old_limit": 300000.0,
+      "new_limit": 0,
+      "change_date": "2026-12-14"
+    },
+    {
+      "code": "006555",
+      "name": "浦银全球智能科技(QDII)A",
+      "old_limit": 1000.0,
+      "new_limit": 5000.0,
+      "change_date": "2026-12-14"
+    },
+    {
+      "code": "080006",
+      "name": "长盛环球行业混合(QDII)A",
+      "old_limit": 10000.0,
+      "new_limit": 100.0,
+      "change_date": "2026-12-14"
+    },
+    {
+      "code": "014002",
+      "name": "浦银全球智能科技(QDII)C",
+      "old_limit": 1000.0,
+      "new_limit": 5000.0,
+      "change_date": "2026-12-14"
+    },
+    {
+      "code": "028491",
+      "name": "长盛环球行业混合(QDII)C",
+      "old_limit": 10000.0,
+      "new_limit": 100.0,
+      "change_date": "2026-12-14"
+    },
     {
       "code": "160213",
       "name": "国泰纳斯达克100指数",
@@ -2310,20 +2359,6 @@
       "old_limit": 100000000000.0,
       "new_limit": 100.0,
       "change_date": "2026-11-17"
-    },
-    {
-      "code": "080006",
-      "name": "长盛环球行业混合(QDII)A",
-      "old_limit": 10000.0,
-      "new_limit": 1000.0,
-      "change_date": "2026-11-13"
-    },
-    {
-      "code": "028491",
-      "name": "长盛环球行业混合(QDII)C",
-      "old_limit": 10000.0,
-      "new_limit": 1000.0,
-      "change_date": "2026-11-13"
     }
   ]
 }
