@@ -1,6 +1,34 @@
 {
-  "generated_at": "2026-12-14T12:15:10.333470+00:00",
+  "generated_at": "2026-12-15T18:08:20.014147+00:00",
   "changes": [
+    {
+      "code": "202801",
+      "name": "南方全球精选配置股票(QDII-FOF)A",
+      "old_limit": 1000000.0,
+      "new_limit": 20000000.0,
+      "change_date": "2026-12-15"
+    },
+    {
+      "code": "021189",
+      "name": "南方亚太精选ETF联接(QDII)A",
+      "old_limit": 20000.0,
+      "new_limit": 50000.0,
+      "change_date": "2026-12-15"
+    },
+    {
+      "code": "021190",
+      "name": "南方亚太精选ETF联接(QDII)C",
+      "old_limit": 20000.0,
+      "new_limit": 50000.0,
+      "change_date": "2026-12-15"
+    },
+    {
+      "code": "023591",
+      "name": "南方全球精选配置股票(QDII-FOF)C",
+      "old_limit": 1000000.0,
+      "new_limit": 20000000.0,
+      "change_date": "2026-12-15"
+    },
     {
       "code": "160717",
       "name": "嘉实H股指数(QDII-LOF)",
