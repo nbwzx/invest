@@ -1,6 +1,20 @@
 {
-  "generated_at": "2026-12-16T10:58:03.707330+00:00",
+  "generated_at": "2026-12-17T04:33:43.742667+00:00",
   "changes": [
+    {
+      "code": "020515",
+      "name": "华泰柏瑞东南亚科技ETF发起式联接(QDII)A",
+      "old_limit": 500.0,
+      "new_limit": 50000.0,
+      "change_date": "2026-12-17"
+    },
+    {
+      "code": "020516",
+      "name": "华泰柏瑞东南亚科技ETF发起式联接(QDII)C",
+      "old_limit": 500.0,
+      "new_limit": 50000.0,
+      "change_date": "2026-12-17"
+    },
     {
       "code": "202801",
       "name": "南方全球精选配置股票(QDII-FOF)A",
