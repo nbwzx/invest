@@ -1,6 +1,83 @@
 {
-  "generated_at": "2026-12-17T04:33:43.742667+00:00",
+  "generated_at": "2026-12-18T03:50:18.273971+00:00",
   "changes": [
+    {
+      "code": "007280",
+      "name": "摩根日本精选股票(QDII)A",
+      "old_limit": 2000.0,
+      "new_limit": 0,
+      "change_date": "2026-12-18"
+    },
+    {
+      "code": "019449",
+      "name": "摩根日本精选股票(QDII)C",
+      "old_limit": 2000.0,
+      "new_limit": 0,
+      "change_date": "2026-12-18"
+    },
+    {
+      "code": "006282",
+      "name": "摩根欧洲动力策略股票(QDII)A",
+      "old_limit": 100.0,
+      "new_limit": 0,
+      "change_date": "2026-12-18"
+    },
+    {
+      "code": "008253",
+      "name": "华宝致远混合(QDII)A",
+      "old_limit": 2000.0,
+      "new_limit": 5000.0,
+      "change_date": "2026-12-18"
+    },
+    {
+      "code": "008254",
+      "name": "华宝致远混合(QDII)C",
+      "old_limit": 2000.0,
+      "new_limit": 5000.0,
+      "change_date": "2026-12-18"
+    },
+    {
+      "code": "501312",
+      "name": "华宝海外科技股票(QDII-LOF)A",
+      "old_limit": 0,
+      "new_limit": 20.0,
+      "change_date": "2026-12-18"
+    },
+    {
+      "code": "017641",
+      "name": "摩根标普500指数(QDII)人民币A",
+      "old_limit": 10.0,
+      "new_limit": 0,
+      "change_date": "2026-12-18"
+    },
+    {
+      "code": "019450",
+      "name": "摩根欧洲动力策略股票(QDII)C",
+      "old_limit": 100.0,
+      "new_limit": 0,
+      "change_date": "2026-12-18"
+    },
+    {
+      "code": "019172",
+      "name": "摩根纳斯达克100指数(QDII)人民币A",
+      "old_limit": 10.0,
+      "new_limit": 0,
+      "change_date": "2026-12-18"
+    },
+    {
+      "code": "019173",
+      "name": "摩根纳斯达克100指数(QDII)人民币C",
+      "old_limit": 10.0,
+      "new_limit": 0,
+      "change_date": "2026-12-18"
+    },
+    {
+      "code": "019305",
+      "name": "摩根标普500指数(QDII)人民币C",
+      "old_limit": 10.0,
+      "new_limit": 0,
+      "change_date": "2026-12-18"
+    },
     {
       "code": "020515",
       "name": "华泰柏瑞东南亚科技ETF发起式联接(QDII)A",
@@ -2394,13 +2471,6 @@
       "old_limit": 100000000000.0,
       "new_limit": 0,
       "change_date": "2026-11-21"
-    },
-    {
-      "code": "019075",
-      "name": "嘉实全球产业精选混合发起式(QDII)人民币",
-      "old_limit": 100000000000.0,
-      "new_limit": 100.0,
-      "change_date": "2026-11-17"
     }
   ]
 }
