@@ -1,6 +1,41 @@
 {
-  "generated_at": "2026-12-22T05:25:11.869414+00:00",
+  "generated_at": "2026-12-23T04:41:22.704686+00:00",
   "changes": [
+    {
+      "code": "160717",
+      "name": "嘉实H股指数(QDII-LOF)",
+      "old_limit": 0,
+      "new_limit": 100000000000.0,
+      "change_date": "2026-12-23"
+    },
+    {
+      "code": "001668",
+      "name": "汇添富全球移动互联混合(QDII)人民币A",
+      "old_limit": 0,
+      "new_limit": 30.0,
+      "change_date": "2026-12-23"
+    },
+    {
+      "code": "160140",
+      "name": "南方道琼斯美国精选A",
+      "old_limit": 0,
+      "new_limit": 100000000000.0,
+      "change_date": "2026-12-23"
+    },
+    {
+      "code": "015202",
+      "name": "汇添富全球移动互联混合(QDII)人民币C",
+      "old_limit": 0,
+      "new_limit": 30.0,
+      "change_date": "2026-12-23"
+    },
+    {
+      "code": "165513",
+      "name": "中信保诚全球商品(QDII)A",
+      "old_limit": 0,
+      "new_limit": 100000000000.0,
+      "change_date": "2026-12-23"
+    },
     {
       "code": "160140",
       "name": "南方道琼斯美国精选A",
