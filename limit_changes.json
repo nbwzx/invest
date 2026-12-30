@@ -1,6 +1,34 @@
 {
-  "generated_at": "2026-12-29T05:49:53.389720+00:00",
+  "generated_at": "2026-12-30T04:50:08.007617+00:00",
   "changes": [
+    {
+      "code": "160717",
+      "name": "嘉实H股指数(QDII-LOF)",
+      "old_limit": 100000000000.0,
+      "new_limit": 0,
+      "change_date": "2026-12-30"
+    },
+    {
+      "code": "161815",
+      "name": "银华抗通胀主题(QDII-FOF-LOF)A",
+      "old_limit": 100000000000.0,
+      "new_limit": 0,
+      "change_date": "2026-12-30"
+    },
+    {
+      "code": "160216",
+      "name": "国泰大宗商品(QDII-LOF)A",
+      "old_limit": 300000.0,
+      "new_limit": 0,
+      "change_date": "2026-12-30"
+    },
+    {
+      "code": "165513",
+      "name": "中信保诚全球商品(QDII)A",
+      "old_limit": 100000000000.0,
+      "new_limit": 0,
+      "change_date": "2026-12-30"
+    },
     {
       "code": "161815",
       "name": "银华抗通胀主题(QDII-FOF-LOF)A",
