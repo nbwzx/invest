@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:11:48.948877+00:00",
+  "generated_at": "2027-01-02T04:43:38.179896+00:00",
   "changes": [
     {
       "code": "110011",
@@ -3591,41 +3591,6 @@
       "old_limit": 10000.0,
       "new_limit": 100.0,
       "change_date": "2026-12-03"
-    },
-    {
-      "code": "457001",
-      "name": "国富亚洲机会股票(QDII)A",
-      "old_limit": 1000.0,
-      "new_limit": 20000.0,
-      "change_date": "2026-12-02"
-    },
-    {
-      "code": "018229",
-      "name": "易方达全球优质企业混合(QDII)A(人民币份额)",
-      "old_limit": 50000.0,
-      "new_limit": 500000.0,
-      "change_date": "2026-12-02"
-    },
-    {
-      "code": "018230",
-      "name": "易方达全球优质企业混合(QDII)C(人民币份额)",
-      "old_limit": 50000.0,
-      "new_limit": 500000.0,
-      "change_date": "2026-12-02"
-    },
-    {
-      "code": "021662",
-      "name": "国富亚洲机会股票(QDII)C",
-      "old_limit": 1000.0,
-      "new_limit": 20000.0,
-      "change_date": "2026-12-02"
-    },
-    {
-      "code": "026015",
-      "name": "宏利印度股票(QDII)C",
-      "old_limit": 0,
-      "new_limit": 100000000000.0,
-      "change_date": "2026-12-02"
     }
   ]
 }
